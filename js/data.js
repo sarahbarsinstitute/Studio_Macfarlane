@@ -10,8 +10,9 @@ const EMAIL = "";
 /* The hero colour, used for buttons, links, the SL seal and the red dot
    beside sold works. Choose one name from COLOURS. To preview another
    without changing this, add ?colour=indigo to the end of the website address. */
-const HERO_COLOUR = "vermilion";
+const HERO_COLOUR = "oxblood";
 const COLOURS = {
+  oxblood:   ["#642D38", "#4E222B"],
   vermilion: ["#C23B22", "#A3311C"],
   indigo:    ["#2B4A6F", "#1F3756"],
   verdigris: ["#3F7468", "#2F5A50"],
@@ -39,12 +40,12 @@ const EXHIBITION = {
    status   "Available", "Reserved", "Sold" or "Private collection".
             Reserved and Sold show the hero-colour dot, as in a gallery.
    price    for example "NZ$850". Leave empty to show "Price on request".
-   Titles in brackets are working titles: change them to your own. */
+*/
 const ORIGINALS = [
   {
     no: "06",
     file: "original-06.jpg", hero: "original-06-tight.jpg",
-    title: "Untitled (Hands)",
+    title: "Almost",
     alt: "Two raised forearms, the hands meeting at the fingertips",
     cat: "Portraits",
     medium: "Archival ink on cotton paper",
@@ -54,7 +55,7 @@ const ORIGINALS = [
     no: "01",
     file: "original-01.jpg",
     details: ["original-01-detail-1.jpg", "original-01-detail-2.jpg", "original-01-detail-3.jpg"],
-    title: "Untitled (Hidden Face)",
+    title: "Held",
     alt: "A smiling face with both hands covering the eyes, strands of hair across the fingertips",
     cat: "Portraits",
     medium: "Archival ink on 300 gsm cotton paper",
@@ -73,7 +74,8 @@ const ORIGINALS = [
   {
     no: "02",
     file: "original-02.jpg",
-    title: "Untitled (Chignon)",
+    show: false,              /* studio study after a published photograph: practice only, not for exhibition or sale */
+    title: "Studio Study",
     alt: "Profile of a woman with eyes closed, her hair drawn in fine line and gathered in a low chignon",
     cat: "Portraits",
     medium: "Archival ink on paper",
@@ -82,7 +84,7 @@ const ORIGINALS = [
   {
     no: "05",
     file: "original-05.jpg",
-    title: "Untitled (From Below)",
+    title: "Upward",
     alt: "Close crop of a woman's face seen from below, cut to a sharp rectangle on the left",
     cat: "Portraits",
     medium: "Archival ink on paper",
@@ -91,7 +93,7 @@ const ORIGINALS = [
   {
     no: "03",
     file: "original-03.jpg",
-    title: "Untitled (Over the Shoulder)",
+    title: "Glance",
     alt: "A woman with swept-back hair resting her chin on her raised shoulder, looking to one side",
     cat: "Portraits",
     medium: "Archival ink on paper",

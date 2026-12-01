@@ -5,14 +5,16 @@
    ========================================================================== */
 :root {
   --white: #FFFFFF;
-  --parchment: #F3EEE5;
-  --wall: #FBFAF7;
-  --sumi: #1F1E1C;
+  --parchment: #F5F1EA;
+  --wall: #FFFFFF;
+  --sumi: #242321;
   --sumi-soft: #6E6A64;
-  --line: #E4DED3;
-  --frame: #2A2725;
-  --shu: #C23B22;
-  --shu-deep: #A3311C;
+  --line: #E3DAD0;
+  --stone: #B8A99A;
+  --rose: #D9C9C1;
+  --frame: #242321;
+  --shu: #642D38;
+  --shu-deep: #4E222B;
   --serif: "Cormorant Garamond", "Cormorant", Garamond, Georgia, serif;
   --sans: "Jost", "Futura", "Century Gothic", system-ui, sans-serif;
   --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35  0 0 0 0 .3  0 0 0 0 .24  0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.38'/%3E%3C/svg%3E");
@@ -82,7 +84,7 @@ section[id], .foot { scroll-margin-top: calc(96px - var(--sec)); }
 /* ---------- hero: one work hung alone ---------- */
 .hero { min-height: 100vh; min-height: 100svh; display: grid; grid-template-rows: 1fr auto; padding-top: 68px; padding-bottom: clamp(28px, 4vw, 56px); }
 .hero-wall { position: relative; display: grid; place-items: center; margin: 0 calc(-1 * var(--pad)); padding: clamp(24px, 4vh, 52px) var(--pad) clamp(14px, 2.4vh, 28px);
-  background: radial-gradient(ellipse 50% 70% at 50% 30%, #FFFFFF 0%, var(--wall) 60%, #F6F4EF 100%); }
+  background: radial-gradient(ellipse 50% 70% at 50% 30%, #FFFFFF 0%, var(--wall) 60%, #F5F1EA 100%); }
 .hero-frame { border-width: 8px; padding: clamp(22px, 3.6vh, 44px); animation: appear 1.6s var(--ease) both; }
 .loupe { position: relative; display: block; padding: 0; border: 0; background: none; overflow: hidden; cursor: none; }
 .loupe img { height: calc(100svh - 470px); max-height: 600px; min-height: 280px; width: auto; }
@@ -108,7 +110,7 @@ section[id], .foot { scroll-margin-top: calc(96px - var(--sec)); }
 .inst-copy p { margin: 0 0 6px; font-size: .95rem; }
 .inst-copy .soft { font-size: .86rem; }
 .wall { --cm: calc(min(44vh, 400px) / 34); overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity; scrollbar-width: thin; scrollbar-color: var(--line) transparent; margin-top: clamp(32px, 5vw, 64px);
-  background: linear-gradient(to bottom, #F6F3EE 0%, var(--wall) 22%, var(--wall) 100%); }
+  background: linear-gradient(to bottom, #F5F1EA 0%, var(--wall) 22%, var(--wall) 100%); }
 .wall:focus-visible { outline-offset: -4px; }
 .hang { display: flex; align-items: center; gap: calc(var(--cm) * 18); width: max-content; min-height: calc(var(--cm) * 50); padding: calc(var(--cm) * 7) max(var(--pad), calc(50vw - var(--cm) * 14)); }
 .hung { position: relative; display: block; flex: none; padding: 0; border: 0; background: none; cursor: zoom-in; scroll-snap-align: center; text-align: left; }
@@ -119,7 +121,7 @@ section[id], .foot { scroll-margin-top: calc(96px - var(--sec)); }
 .hung:hover .frame { transform: translateY(-3px); }
 .wall-label { position: absolute; left: calc(100% + var(--cm) * 3.5); bottom: 0; width: 15ch; margin: 0; font-size: .7rem; line-height: 1.55; color: var(--sumi-soft); }
 .wall-label b { display: block; font: italic 400 .95rem/1.3 var(--serif); color: var(--sumi); }
-.floor { height: clamp(40px, 7vw, 90px); background: linear-gradient(to bottom, #E9E3D8 0, #E9E3D8 2px, var(--parchment) 2px, #EEE8DE 100%); }
+.floor { height: clamp(40px, 7vw, 90px); background: linear-gradient(to bottom, #E3DAD0 0, #E3DAD0 2px, var(--parchment) 2px, #EFE9E0 100%); }
 
 /* ---------- exhibition text ---------- */
 .statement { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap); }
@@ -156,12 +158,6 @@ section[id], .foot { scroll-margin-top: calc(96px - var(--sec)); }
 /* ---------- editions ---------- */
 .editions { background: var(--parchment); margin-top: var(--sec); }
 .editions .sec-head { border-color: rgba(31, 30, 28, .14); }
-.ed-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap); align-items: center; }
-.scarf { grid-column: 1 / 7; }
-.scarf figcaption { margin-top: 26px; font-size: .78rem; color: var(--sumi-soft); text-align: center; }
-.ed-list { grid-column: 8 / 12; }
-.ed-list article { padding: 22px 0; border-top: 1px solid rgba(31, 30, 28, .14); }
-.ed-list article:last-of-type { border-bottom: 1px solid rgba(31, 30, 28, .14); margin-bottom: 30px; }
 .ed-list h3 { margin-bottom: 8px; }
 .ed-list p { margin: 0; font-size: .9rem; color: var(--sumi-soft); }
 
@@ -225,7 +221,7 @@ section[id], .foot { scroll-margin-top: calc(96px - var(--sec)); }
 .legal a { text-decoration: none; }
 .legal a:hover { color: var(--shu); }
 .setup { position: fixed; inset: auto 0 0; z-index: 30; margin: 0; max-width: none; padding: 10px var(--pad); background: var(--sumi); color: var(--white); font-size: .8rem; }
-.setup code { color: #F2B8AC; }
+.setup code { color: var(--rose); }
 
 /* ---------- artwork viewer: a full-screen artwork page ---------- */
 dialog { border: 0; padding: 0; margin: 0; background: var(--white); color: var(--sumi); width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; }
@@ -242,13 +238,13 @@ dialog::backdrop { background: var(--white); }
 .thumbs img { width: 100%; height: 100%; object-fit: cover; }
 
 /* "See it on a wall": the work drawn to scale beside a bench */
-.room { --k: 2px; position: relative; overflow: hidden; background: linear-gradient(to bottom, #F6F3EE, var(--wall) 30%); }
-.room::after { content: ""; position: absolute; inset: auto 0 0; height: var(--floor); background: linear-gradient(to bottom, #E6DFD3 0 2px, var(--parchment) 2px); }
+.room { --k: 2px; position: relative; overflow: hidden; background: linear-gradient(to bottom, #F5F1EA, var(--wall) 30%); }
+.room::after { content: ""; position: absolute; inset: auto 0 0; height: var(--floor); background: linear-gradient(to bottom, #E3DAD0 0 2px, var(--parchment) 2px); }
 .room .frame { position: absolute; left: 50%; bottom: calc(var(--floor) + var(--lift)); transform: translateX(-50%); border-width: calc(var(--k) * 1.5); padding: calc(var(--k) * 5); }
 .room .frame img { width: calc(var(--w) * var(--k)); height: calc(var(--h) * var(--k)); object-fit: cover; }
 .bench { position: absolute; left: 50%; bottom: var(--floor); width: calc(120 * var(--k)); height: calc(45 * var(--k)); transform: translateX(-50%); }
-.bench::before { content: ""; position: absolute; inset: 0 0 auto; height: calc(5 * var(--k)); background: #CDBFA9; }
-.bench::after { content: ""; position: absolute; inset: calc(5 * var(--k)) calc(8 * var(--k)) 0; border-left: calc(4 * var(--k)) solid #BFAF97; border-right: calc(4 * var(--k)) solid #BFAF97; }
+.bench::before { content: ""; position: absolute; inset: 0 0 auto; height: calc(5 * var(--k)); background: #B8A99A; }
+.bench::after { content: ""; position: absolute; inset: calc(5 * var(--k)) calc(8 * var(--k)) 0; border-left: calc(4 * var(--k)) solid #A99887; border-right: calc(4 * var(--k)) solid #A99887; }
 .scale-note { position: absolute; left: clamp(20px, 3vw, 40px); bottom: calc(var(--floor) / 2 - .5em); margin: 0; font-size: .74rem; color: var(--sumi-soft); z-index: 1; }
 
 .label { position: relative; padding: clamp(28px, 4vh, 48px) clamp(24px, 2.6vw, 40px) 26px; overflow: auto; display: flex; flex-direction: column; align-items: flex-start; border-left: 1px solid var(--line); }
@@ -264,15 +260,6 @@ dialog::backdrop { background: var(--white); }
 .label nav { margin-top: auto; padding-top: 28px; width: 100%; display: flex; justify-content: space-between; gap: 16px; }
 
 /* ---------- reused studies and form ---------- */
-.scarf-square { width: min(100%, 500px); margin: 0 auto; aspect-ratio: 1; padding: 10%; transform: rotate(-3deg);
-  background:
-    repeating-linear-gradient(90deg, transparent 0 20px, rgba(31, 30, 28, .88) 20px 30px, transparent 30px 38px, var(--shu) 38px 40px, transparent 40px 66px),
-    repeating-linear-gradient(0deg, transparent 0 20px, rgba(31, 30, 28, .88) 20px 30px, transparent 30px 38px, var(--shu) 38px 40px, transparent 40px 66px),
-    var(--white);
-  box-shadow: 0 36px 60px -40px rgba(31, 30, 28, .55); }
-.scarf-field { position: relative; height: 100%; background: var(--parchment); }
-.scarf-field::after { content: ""; position: absolute; inset: 4%; border: 1px solid var(--sumi); }
-.scarf-field img { position: absolute; inset: 9%; width: 82%; height: 82%; object-fit: contain; }
 .ground { display: grid; place-items: center; overflow: hidden; background: var(--parchment); }
 .study-carton .ground { aspect-ratio: 4 / 5; }
 .study-spread .ground { aspect-ratio: 16 / 11; }
@@ -327,8 +314,6 @@ textarea { resize: vertical; }
   .sec-head p { margin-top: 8px; }
   .filters { margin-top: 0; }
 
-  .scarf, .ed-list { grid-column: 1 / -1; }
-  .ed-list { margin-top: 56px; }
   .co-intro { margin-left: 0; }
   .study-carton, .study-spread { grid-column: 1 / -1; margin-top: 0; }
   .study-spread { margin-top: 32px; }
@@ -363,7 +348,7 @@ textarea { resize: vertical; }
 }
 
 /* ---------- paper: a faint cotton grain on the parchment grounds ---------- */
-.editions, .foot, .ground, .scarf-field, .plate .pic, .hero-wall { position: relative; isolation: isolate; }
+.editions, .foot, .ground, .plate .pic, .hero-wall { position: relative; isolation: isolate; }
 .editions::before, .foot::before, .hero-wall::before { content: ""; position: absolute; inset: 0; z-index: -1; background-image: var(--grain); opacity: .5; pointer-events: none; }
 .hero-wall::before { opacity: .28; }
 /* the lockup's hairline, carried into the exhibition title */
@@ -372,3 +357,37 @@ textarea { resize: vertical; }
 .hero h1::after { content: ""; flex: 1; height: 1px; background: var(--sumi); opacity: .35; margin-top: .2em; min-width: 40px; }
 .hero-title > div:first-child { grid-column: 1 / 8; }
 .hero-meta { grid-column: 8 / 10; }
+
+/* ---------- silk: a small collection, laid out like a lookbook ---------- */
+.silk { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap); align-items: stretch; }
+.silk figure { display: flex; flex-direction: column; min-width: 0; }
+.silk figcaption { margin-top: 12px; font-size: .78rem; color: var(--sumi-soft); }
+.s-flat { grid-column: 1 / 7; }
+.s-flat img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.s-name { font: italic 400 1.2rem/1 var(--serif); color: var(--sumi); margin-right: 8px; }
+.s-worn { grid-column: 7 / 10; }
+.s-detail { grid-column: 10 / 13; }
+/* the two tall images take the height of the flat square, whatever the width */
+.s-worn img, .s-detail img { flex: 1 1 auto; height: 0; min-height: 0; width: 100%; object-fit: cover; }
+.s-worn img { object-position: 45% 30%; background: var(--rose); }
+.ed-list { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap); margin-top: clamp(48px, 6vw, 88px); align-items: start; }
+.ed-list .ed-intro { grid-column: 1 / 5; font: 400 clamp(1.2rem, 1.6vw, 1.45rem)/1.45 var(--serif); margin: 0; color: var(--sumi); }
+.ed-list article { padding: 18px 0 0; border-top: 1px solid var(--stone); }
+.ed-list article:nth-of-type(1) { grid-column: 5 / 9; }
+.ed-list article:nth-of-type(2) { grid-column: 9 / 13; }
+.ed-cta { grid-column: 5 / 13; margin: 26px 0 0; }
+.ed-list .colourways { margin-top: 14px; display: flex; align-items: center; gap: 8px; font-size: .82rem; color: var(--sumi); }
+.sw { display: inline-block; width: 14px; height: 14px; border-radius: 50%; box-shadow: 0 0 0 1px rgba(36, 35, 33, .15); }
+.sw-ink-first { background: var(--sumi); }
+.sw-second { margin-left: 14px; }
+.sw-oxblood { background: var(--shu); }
+.ed-note { margin: 40px 0 0; font-size: .74rem; }
+@media (max-width: 900px) {
+  .s-flat { grid-column: 1 / -1; margin-bottom: 28px; }
+  .s-worn { grid-column: 1 / 7; }
+  .s-detail { grid-column: 7 / 13; }
+  .s-worn img, .s-detail img { height: auto; flex: none; aspect-ratio: 4 / 5; }
+  .ed-list .ed-intro, .ed-list article:nth-of-type(1), .ed-list article:nth-of-type(2), .ed-cta { grid-column: 1 / -1; }
+  .ed-list article { margin-top: 24px; }
+}
+.s-detail img { object-position: 92% 75%; }
