@@ -391,3 +391,14 @@ textarea { resize: vertical; }
   .ed-list article { margin-top: 24px; }
 }
 .s-detail img { object-position: 92% 75%; }
+
+/* ---------- logo: the hand signature, and the circular mark ---------- */
+.brand { flex-direction: column; align-items: flex-start; gap: 2px; color: var(--sumi); }
+.brand .sig { height: 42px; width: auto; fill: currentColor; display: block; margin-left: -2px; }
+.brand small { font: 400 .52rem/1 var(--sans); letter-spacing: .32em; text-transform: uppercase; color: var(--sumi-soft); }
+.logo-lg { width: clamp(110px, 11vw, 150px); height: auto; fill: var(--sumi); }
+.foot-grid > .logo-lg { grid-column: 11 / 13; justify-self: end; }
+@media (max-width: 900px) {
+  .brand .sig { height: 30px; }
+  .foot-grid > .logo-lg { grid-column: 1 / -1; justify-self: start; grid-row: 1; margin-bottom: 40px; }
+}

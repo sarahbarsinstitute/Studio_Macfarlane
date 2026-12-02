@@ -2,7 +2,7 @@
    EDIT HERE. This is the main file you change.
    ------------------------------------------------------------------ */
 
-/* Your contact email, for example "studio@sarahlauren.com".
+/* Your contact email, for example "studio@sarahlaurenstudio.com".
    While it is empty, the site shows a "Setup needed" notice and
    enquiry links and the enquiry form are switched off. */
 const EMAIL = "";

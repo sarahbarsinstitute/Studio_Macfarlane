@@ -30,7 +30,15 @@ The two studies in Collaborations and the scarf in Silk are built in HTML and CS
 3. Go to Settings > Pages. Under Build and deployment choose Deploy from a branch, branch `main`, folder `/ (root)`, then Save.
 4. Your site appears at `https://USERNAME.github.io/sarah-lauren/`.
 
-## Custom domain
-1. In Settings > Pages enter your domain and Save.
-2. At your registrar add A records for `@` to 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153, and a CNAME for `www` to `USERNAME.github.io`.
-3. Wait for DNS (up to a day), then tick Enforce HTTPS.
+## Custom domain: sarahlaurenstudio.com
+The site already contains a file called `CNAME` holding `sarahlaurenstudio.com`. Upload it with everything else.
+
+1. At your domain registrar, open the DNS settings for sarahlaurenstudio.com and add:
+   - four **A** records for `@` pointing to 185.199.108.153, 185.199.109.153, 185.199.110.153 and 185.199.111.153
+   - one **CNAME** record for `www` pointing to `USERNAME.github.io` (your GitHub username)
+   Delete any other A records or "parking page" records the registrar added for `@`.
+2. On GitHub, open the repository's Settings > Pages, type `sarahlaurenstudio.com` under Custom domain and Save.
+3. Wait for the DNS check to pass (from a few minutes up to a day), then tick **Enforce HTTPS**.
+
+## Email
+Set up a mailbox on the domain, such as studio@sarahlaurenstudio.com, through your registrar or an email provider. Once it receives mail, put the address in `EMAIL` in `js/data.js`. The enquiry buttons and form switch on, and the "Setup needed" notice disappears.
